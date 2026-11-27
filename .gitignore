@@ -1,0 +1,15 @@
+# Packages
+node_modules/
+
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# Runtime
+*.cache
+
+# Typescript
+*.tsbuildinfo
+.out/

@@ -1,0 +1,21 @@
+[Unit]
+Description=Generic loopback forwarding proxy
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/path/to/generic-forward-proxy
+ExecStart=/usr/bin/node /path/to/generic-forward-proxy/proxy.mjs
+Environment=PORT=8787
+Environment=HOST=127.0.0.1
+Environment=UPSTREAM=https://example.com
+# Optional HTTP CONNECT proxy, e.g. Clash/Mihomo:
+# Environment=PROXY=http://127.0.0.1:7890
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+UMask=0077
+
+[Install]
+WantedBy=default.target

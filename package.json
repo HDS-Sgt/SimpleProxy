@@ -1,0 +1,13 @@
+{
+  "name": "generic-forward-proxy",
+  "version": "1.0.0",
+  "description": "Generic HTTPS local forwarding proxy with optional CONNECT proxy support",
+  "main": "proxy.mjs",
+  "type": "module",
+  "scripts": {
+    "test": "node --test proxy.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
